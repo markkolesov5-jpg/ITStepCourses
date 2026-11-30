@@ -11,6 +11,3 @@ if __name__ == "__main__":
 
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
 print("Перше заняття по git")
-
-print("Вітаємо вас у нашій бібліотеці")
-print("Гарного вам дня")
