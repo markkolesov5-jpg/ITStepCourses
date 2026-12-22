@@ -54,7 +54,7 @@ print(filtered_names)
 # ● list – список елементів
 # ● str – елемент для видалення
 # Функція нічого не повертає, список повинен
-# змінитися за межами функції
+# змінитися за межами функції,nnnn
 def remove_item(items):
     target = input("Введіть, який предмет хочете видалити: ").strip()
     if target in items:
@@ -62,7 +62,7 @@ def remove_item(items):
 
 
 # приклад використання
-products = ["Молоко", "Хліб", "Яйця", "Сир"]
+products = ["Молоко", "Хліб", "Яйця", "Сир", "Цукерка"]
 remove_item(products)
 
 print(products)
